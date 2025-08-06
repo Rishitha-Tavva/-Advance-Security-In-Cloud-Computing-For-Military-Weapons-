@@ -1,0 +1,72 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : Apr 4, 2018, 12:55:14 PM
+    Author     : Acer
+*/
+ #main{
+                width:100%;
+                height:auto;
+             border:1px solid black;
+             background-image:url(images/military3.jpg);
+             background-repeat: no-repeat;
+             background-size:100% 800px;
+             background-attachment: fixed;
+             
+            }
+            h1{
+                
+                color:white;
+            }
+            #links{
+                
+                width:100%;
+                height:40px;
+                
+            }
+            #abstract{
+                width:600px;
+                height:600px;
+                
+               float:right;
+               margin-right:20px;
+              
+            }
+            #image{
+                width:600px;
+                height:600px;
+                
+                background-image: url("images/map.PNG");
+                background-repeat: no-repeat;
+                background-size:450px 400px;
+                margin-left:60px;
+                margin-top:20px;
+            }
+            ul li{
+                
+                float:right;
+                margin-right:60px;
+                font-weight:bold;
+                list-style: none;
+                
+            }
+            a{
+                text-decoration: none;
+                color:white;
+            }
+            a:hover{
+                
+                color:violet;
+            }
+            #logo{
+                width:300px;
+                height:200px;
+            
+                 background-image:url(images/indian-army.png);
+                 background-repeat: no-repeat;
+                background-size:300px 200px;
+                margin-left:80px;
+            }
